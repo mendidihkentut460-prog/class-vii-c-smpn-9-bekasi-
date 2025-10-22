@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kelas VII C - SMPN 9 Bekasi</title>
+  <style>
+    :root {
+      --utama: #3c8c4b;
+      --sekunder: #63b175;
+      --putih: #ffffff;
+      --abu: #f5f5f5;
+      --teks: #222;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      font-family: 'Poppins', Arial, sans-serif;
+      margin: 0;
+      background: var(--abu);
+      color: var(--teks);
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--utama), var(--sekunder));
+      color: var(--putih);
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      letter-spacing: 2px;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 1.1rem;
+      opacity: 0.9;
+    }
+
+    main {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    section, aside {
+      background: var(--putih);
+      border-radius: 14px;
+      padding: 25px;
+      margin-bottom: 25px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      border-left: 5px solid var(--utama);
+      padding-left: 10px;
+      font-size: 1.4rem;
+      margin-bottom: 15px;
+      color: var(--utama);
+    }
+
+    ol li, ul li { line-height: 1.8; }
+
+    .profil-img {
+      width: 100%;
+      border-radius: 12px;
+      margin: 15px 0;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 25px;
+    }
+
+    .siswa-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+      gap: 10px;
+    }
+
+    .siswa-item {
+      background: var(--abu);
+      border-radius: 10px;
+      text-align: center;
+      padding: 8px 0;
+      font-weight: 500;
+      box-shadow: inset 0 0 4px rgba(0,0,0,0.05);
+    }
+
+    .pengurus-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .role {
+      background: var(--abu);
+      padding: 10px;
+      border-radius: 10px;
+      text-align: center;
+      font-weight: 500;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #555;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 768px) {
+      .grid { grid-template-columns: 1fr; }
+      header h1 { font-size: 2rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Kelas VII C</h1>
+    <p>SMPN 9 Bekasi</p>
+  </header>
+
+  <main>
+    <div class="grid">
+      <section>
+        <h2>Profil Kelas</h2>
+        <p>Kelas VII C adalah kelas yang penuh semangat, kreatif, dan kompak. Kami menjunjung tinggi nilai-nilai 7C yang menjadi identitas kebanggaan kami.</p>
+        <img src="images/profil.jpg" alt="Profil Kelas VII C" class="profil-img" onerror="this.style.display='none'" />
+
+        <h3>Nilai 7C Kami:</h3>
+        <ol>
+          <li>Clever</li>
+          <li>Creative</li>
+          <li>Confident</li>
+          <li>Courageous</li>
+          <li>Charming</li>
+          <li>Cheerful</li>
+          <li>Champion</li>
+        </ol>
+
+        <h2>Daftar Siswa (Laki-laki)</h2>
+        <div class="siswa-grid">
+          <div class="siswa-item">Achsan</div>
+          <div class="siswa-item">Iggy</div>
+          <div class="siswa-item">Azril</div>
+          <div class="siswa-item">Dzaky</div>
+          <div class="siswa-item">Arjuna</div>
+          <div class="siswa-item">Mikael</div>
+          <div class="siswa-item">Abyan</div>
+          <div class="siswa-item">Alif</div>
+          <div class="siswa-item">Koresh</div>
+          <div class="siswa-item">Sultan</div>
+          <div class="siswa-item">Najmi</div>
+          <div class="siswa-item">Fahmi</div>
+          <div class="siswa-item">Dimas</div>
+          <div class="siswa-item">Raffi</div>
+          <div class="siswa-item">Rayyan</div>
+          <div class="siswa-item">Khairul</div>
+          <div class="siswa-item">Novandra</div>
+          <div class="siswa-item">Ramadan</div>
+          <div class="siswa-item">Hamzah</div>
+          <div class="siswa-item">Risvan</div>
+          <div class="siswa-item">Faiz</div>
+          <div class="siswa-item">Langit</div>
+        </div>
+
+        <h2>Daftar Siswa (Perempuan)</h2>
+        <p>Tambahkan nama siswi di sini agar data lebih lengkap.</p>
+        <div class="siswa-grid">
+          <!-- Tambahkan nama siswi di bawah ini -->
+        </div>
+      </section>
+
+      <aside>
+        <h2>Struktur Pengurus Kelas</h2>
+        <div class="pengurus-list">
+          <div class="role">Ketua Kelas<br><b>Kayla Rahma A.</b></div>
+          <div class="role">Wakil Ketua<br><b>Faiz Hadi N.</b></div>
+          <div class="role">Bendahara 1<br><b>Ray Khanza</b></div>
+          <div class="role">Bendahara 2<br><b>Bunga Arini</b></div>
+          <div class="role">Sekretaris 1<br><b>Alif Imam Khoiriko</b></div>
+          <div class="role">Sekretaris 2<br><b>Achsan Farisqi</b></div>
+          <div class="role">Keamanan 1<br><b>M. Iggy A.</b></div>
+          <div class="role">Keamanan 2<br><b>M. Dzaky A.</b></div>
+        </div>
+      </aside>
+    </div>
+
+    <footer>
+      <p>© 2025 Kelas VII C - SMPN 9 Bekasi | Dibuat dengan semangat kebersamaan</p>
+    </footer>
+  </main>
+</body>
+</html>
